@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجري</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f5f5f5;
+    margin: 0;
+}
+
+header {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 22px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+    padding: 15px;
+}
+
+.product {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product h3 {
+    font-size: 16px;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+
+button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #218838;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>🛒 متجري الإلكتروني</header>
+
+<div class="products">
+
+    <div class="product">
+        <img src="https://via.placeholder.com/150">
+        <h3>منتج 1</h3>
+        <div class="price">$10</div>
+        <button onclick="addToCart('منتج 1')">إضافة</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/150">
+        <h3>منتج 2</h3>
+        <div class="price">$20</div>
+        <button onclick="addToCart('منتج 2')">إضافة</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/150">
+        <h3>منتج 3</h3>
+        <div class="price">$15</div>
+        <button onclick="addToCart('منتج 3')">إضافة</button>
+    </div>
+
+</div>
+
+<script>
+function addToCart(product) {
+    alert("تمت إضافة " + product + " إلى السلة");
+}
+</script>
+
+</body>
+</html>
